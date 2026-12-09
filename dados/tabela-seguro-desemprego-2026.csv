@@ -1,0 +1,6 @@
+faixa,media_salarios_de,media_salarios_ate,calculo,parcela_minima,parcela_maxima
+1,0.00,2222.17,80% da media salarial,1621.00,1777.74
+2,2222.18,3703.99,R$ 1.777,74 + 50% do que exceder R$ 2.222,17,1777.74,2518.65
+3,3703.99,999999.99,R$ 2.518,65 fixo (teto),2518.65,2518.65
+piso,1621.00,-,salario minimo 2026,1621.00,1621.00
+teto,3703.99,-,valor fixo,2518.65,2518.65
